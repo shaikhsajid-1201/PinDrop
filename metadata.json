@@ -1,0 +1,6 @@
+{
+  "name": "PinDrop",
+  "description": "Save public Pinterest images, GIFs, and videos directly to your device gallery with preview, quality selection, and rewarded video unlock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
